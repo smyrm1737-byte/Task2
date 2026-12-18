@@ -1,0 +1,41 @@
+.task3,
+.task3
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.task3 div{
+background-color: rgb(255, 255, 255);
+height: 300px;
+width: 75%;
+margin:30px auto;
+border-radius: 15px;
+padding: 20px;
+padding-top: 40px;
+}
+.colors-card p{
+font-size: 17px;
+font-weight: bold;
+margin: 0 0 29px;
+}
+.color-name{
+color: rgb(230, 11, 11);
+}
+.color-hex{
+    color: #009688;
+}
+.color-rgb{
+    color: rgb(16,33,54);
+}
+.color-hsl{
+    color: hsl(276,50%,40%);
+}
+.color-rgba{
+    color:rgb(218, 147, 89);
+}
+
+
+
+
+

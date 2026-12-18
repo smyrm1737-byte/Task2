@@ -1,0 +1,30 @@
+.task1,
+.task1
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+body{
+background-color: #a3673b;
+padding: 20px;
+}
+.task1> div{
+background-color: rgb(255, 255, 255);
+height: 170px;
+width: 75%;
+margin:30px auto;
+border-radius: 15px;
+padding-top: 40px;
+}
+.task1 h1{
+
+    text-align: center;
+    color: rgb(212, 72, 17);
+    margin-bottom: 10px;
+}
+.task1 h4{
+text-align: center;
+color: rgb(34, 37, 37);
+margin: 5%;
+}

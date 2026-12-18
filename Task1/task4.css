@@ -1,0 +1,43 @@
+.task4,
+.task4
+*{
+margin: 0;
+padding: 0;
+}
+.night-card {
+ padding: 36px 20px 27px;   
+background-color: rgb(255, 255, 255);
+height: 170px;
+width: 75%;
+margin:30px auto;
+border-radius: 15px;
+padding-top: 40px;
+}
+.night-banner {
+ background-color: #1d3454;
+color: #ffffff;
+text-align: center;
+padding: 7px 0;
+margin-bottom: 21px;
+}
+.night-banner h3 {
+font-size: 28px;
+margin: 0;
+}
+.club-name {
+ font-size: 13px;
+ letter-spacing: 3px;
+ text-transform: uppercase;
+ text-align: center;
+ color: #e8742c;
+ margin: 0 0 10px;
+}
+.night-text {
+ font-size: 13px;
+ line-height: 1.8;
+ margin: 0;
+}
+.meet-time {
+font-weight: bold;
+background-color: #fcdc68;
+}
